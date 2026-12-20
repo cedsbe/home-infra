@@ -1,5 +1,7 @@
 # Home Infrastructure Automation
 
+> **Archived.** This repository is frozen and no longer maintained. The homelab moved to bare-metal Talos without Proxmox and now lives in [cedsbe/homelab](https://github.com/cedsbe/homelab), including the Terraform that used to be here.
+
 A comprehensive Infrastructure as Code solution for home lab automation using Talos Linux on Proxmox VE, featuring GitOps deployment with ArgoCD.
 
 ## 🏗️ Architecture Overview
